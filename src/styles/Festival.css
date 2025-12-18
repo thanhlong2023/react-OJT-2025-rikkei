@@ -1,0 +1,130 @@
+/* ========================================
+   FESTIVAL.CSS - Festival pages specific
+   Matches original Festival.css design
+   ======================================== */
+
+/* ====== FESTIVAL LIST PAGE ====== */
+.festival-main { width: 100%; }
+
+/* List page banner */
+.festival-list-banner {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  overflow: hidden;
+}
+
+.festival-list-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 810px;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.listContent {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 80px 104px 80px;
+}
+
+.avata {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.avata img {
+  border-radius: 5px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bodyConten {
+  border-bottom: 1px solid #374151;
+  padding: 20px 0px;
+  width: 100%;
+  display: block;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bodyConten:hover { background-color: rgba(255,255,255,0.02); }
+
+.festival-row { display: flex; gap: 24px; }
+.festival-content { flex: 1; min-width: 0; }
+.festival-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.title1 { display: none; color: white; font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+.title2 { color: white; font-size: 16px; font-weight: 600; margin: 0; flex: 1; }
+.date { color: #9CA3AF; font-size: 13px; white-space: nowrap; margin-left: 16px; }
+
+/* ====== FESTIVAL DETAIL PAGE ====== */
+.festival-detail { padding-top: 80px; width: 100%; }
+
+.festival-detail-banner {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  overflow: hidden;
+}
+
+.festival-detail-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.festival-detail-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 80px 80px;
+}
+
+.festival-detail-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.festival-detail-text {
+  font-size: 15px;
+  color: #D1D5DB;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.festival-detail-text p { margin-bottom: 16px; }
+.festival-schedule { margin-top: 40px; }
+.festival-schedule-banner { width: 100%; border-radius: 12px; margin-bottom: 32px; }
+
+/* ====== TABLET (≤768px) ====== */
+@media (max-width: 768px) {
+  .festival-main { margin-top: 64px; }
+  .festival-list-banner img { max-height: 432px; }
+  .listContent { padding: 20px 16px 24px 16px; }
+  .title2 { display: none; }
+  .title1 { display: block; margin-bottom: 16px; }
+  .bodyConten { padding: 24px 0px; }
+  .avata { width: 150px; height: 150px; }
+  .date { font-size: 12px; }
+  .festival-detail { padding-top: 64px; }
+  .festival-detail-content { padding: 24px 16px 48px; }
+  .festival-detail-title { font-size: 22px; }
+  .festival-detail-text { font-size: 14px; }
+}
+
+/* ====== MOBILE (≤390px) ====== */
+@media (max-width: 390px) {
+  .festival-main { margin-top: 64px; }
+  .festival-list-banner img { max-height: 220px; }
+  .bodyConten { padding: 20px 0px; }
+  .listContent { padding: 24px 16px 28px 16px; }
+  .avata { width: 150px; height: 150px; }
+  .festival-detail-title { font-size: 18px; }
+}

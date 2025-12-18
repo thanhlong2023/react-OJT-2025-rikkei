@@ -1,0 +1,145 @@
+/* ========================================
+   CALENDAR.CSS - Calendar page specific
+   ======================================== */
+
+main.calendar-page,
+.calendar-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.Calendar-top-title {
+  width: 100%;
+  max-width: 1280px;
+  margin-bottom: 30px;
+  padding-top: 100px;
+}
+
+.Calendar-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.phim-dangchieu { margin-left: 8px; }
+
+.Calendar-title-button {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 16px auto;
+}
+
+.Calendar-title-button button {
+  width: 110px;
+  height: 40px;
+  border: 1px solid #374151;
+  border-radius: 7px;
+  background-color: #0B0D13;
+  color: white;
+  font-size: 14px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.Movie-phim {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+.movie-card {
+  width: calc(50% - 12px);
+  height: 310px;
+  position: relative;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.movie-card img {
+  width: 220px;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+  object-fit: cover;
+}
+
+.Card-content {
+  font-size: 14px;
+  position: relative;
+  width: calc(100% - 220px);
+  padding: 24px;
+}
+
+.type-time { gap: 20px; font-size: 12px; margin-bottom: 12px; }
+.type-time p { margin-bottom: 4px; }
+#title { margin-bottom: 8px; font-size: 14px; font-weight: bold; }
+.schedule { margin: 12px 0 8px 0; }
+
+.active-future-button {
+  display: flex;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 36px;
+  margin-top: 5px;
+  margin-right: 5px;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.div-2D {
+  width: 40px;
+  height: 34px;
+  color: #D1D5DB;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid #374151;
+  border-radius: 10px;
+  background-color: transparent;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+
+.text-danger-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .Calendar-top-title { padding-top: 80px; }
+  .Movie-phim { gap: 16px; }
+  .movie-card { width: calc(50% - 8px); height: auto; min-height: 280px; }
+  .movie-card img { width: 150px; }
+  .Card-content { width: calc(100% - 150px); padding: 16px; }
+  .active-future-button { max-width: 50px; height: 30px; font-size: 12px; }
+  .type-time { flex-direction: column; gap: 0; }
+  .schedule { margin: 8px 0; }
+}
+
+@media (max-width: 576px) {
+  main.calendar-page, .calendar-page { padding: 0 12px; }
+  .Calendar-top-title { padding-top: 72px; }
+  .Movie-phim { flex-direction: column; gap: 16px; }
+  .movie-card { width: 100%; height: auto; }
+  .movie-card img { width: 120px; }
+  .Card-content { width: calc(100% - 120px); padding: 12px; }
+  .div-2D { font-size: 14px; width: 36px; height: 30px; }
+  .type-time { font-size: 11px; }
+  .active-future-button { width: 50px; height: 28px; font-size: 11px; }
+  .Calendar-title-button button { width: 90px; font-size: 12px; height: 36px; }
+}

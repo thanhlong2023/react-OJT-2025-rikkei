@@ -1,0 +1,80 @@
+/* ========================================
+   NEWS.CSS - News & Promotions page styles
+   ======================================== */
+
+main.news-page,
+.news-page {
+  background-color: #0B0D13;
+  padding: 100px 80px 64px;
+}
+
+main.news-page h2,
+.news-page h2 {
+  color: #f0f0f0;
+  font-size: 24px;
+  text-align: center;
+  margin: 0 auto 20px;
+}
+
+.news-grandmother {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.news-mother {
+  width: 305px;
+  min-height: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 85px rgba(141, 141, 141, 0.3);
+  border: 1px solid #374151;
+  cursor: pointer;
+  display: block;
+}
+
+.news-mother img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.news-baby { padding: 16px; width: 100%; }
+.news-date { font-size: 14px; color: #dfdede; margin-bottom: 5px; font-weight: lighter; }
+.news-title {
+  font-size: 16px;
+  font-weight: bold;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+.pagination { display: flex; justify-content: end; margin-top: 30px; }
+.pagination button {
+  background-color: #000;
+  color: #fff;
+  margin-right: 27px;
+  width: 93px;
+  height: 36px;
+  border: 1px solid #1E293B;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  main.news-page, .news-page { padding: 80px 16px 48px; }
+  .news-grandmother { flex-direction: column; align-items: center; }
+  .news-mother { width: 100%; margin-bottom: 20px; }
+  .news-baby { height: auto; }
+  .pagination { display: none; }
+}
+
+@media (max-width: 390px) {
+  main.news-page, .news-page { padding: 72px 16px 48px; }
+  .news-mother { height: auto; }
+  .news-baby { width: 100%; }
+}

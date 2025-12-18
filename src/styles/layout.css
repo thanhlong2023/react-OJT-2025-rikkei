@@ -1,0 +1,418 @@
+/* ========================================
+   LAYOUT.CSS - Header, Footer, Modals
+   ======================================== */
+
+/* ====== HEADER ====== */
+header {
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 80px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  background-color: rgba(11, 13, 19, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 9000;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 20px;
+}
+
+header .logo img {
+  width: 70px;
+  height: 50px;
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+header .logo-text {
+  display: none;
+  font-size: 12px;
+}
+
+header .logo-text p {
+  font-size: 12px;
+  color: #fff;
+  margin: 0;
+}
+
+header .nav {
+  margin-left: 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex: 1;
+}
+
+header .nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+header .nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+header .nav a.active { color: red; }
+header .nav a:hover { color: red; }
+
+header .button {
+  display: flex;
+  gap: 16px;
+}
+
+header .button-black,
+header .button-red {
+  height: 40px;
+  border: none;
+  border-radius: 9999px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+header .button-black {
+  width: 126px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+header .button-black:hover {
+  background-color: #1F2937;
+}
+
+header .button-red {
+  width: 144px;
+  color: #fff;
+}
+
+header .menu-icon {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+header .menu-icon span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+header #menu-toggle {
+  display: none;
+}
+
+/* User Dropdown */
+header .dropdown-user {
+  position: relative;
+  display: inline-block;
+}
+
+header .btn-user {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+header .dropdown-content {
+  position: absolute;
+  background-color: #1F2937;
+  right: 0;
+  top: 110%;
+  min-width: 140px;
+  border-radius: 10px;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+header .dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.2s;
+}
+
+header .dropdown-content a:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* ====== MAIN CONTENT ====== */
+main {
+  padding-top: 80px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: rgba(11, 13, 19, 0.7);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: auto;
+  width: 100%;
+}
+
+footer .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+footer .footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+footer .footer-links a:hover {
+  text-decoration: underline;
+}
+
+footer .social-items {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+footer .social-items .group {
+  display: flex;
+  gap: 10px;
+}
+
+footer .social-items img {
+  height: 30px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+footer .footer-info {
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: auto;
+}
+
+footer .footer-info p {
+  margin: 5px 0;
+}
+
+/* ====== MODALS ====== */
+.modal-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  z-index: 9999;
+  padding: 40px 20px;
+}
+
+.modal-layout .blur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(6px);
+  background-color: rgba(13, 17, 28, 0.4);
+  z-index: 9998;
+}
+
+.modal-layout .login-container {
+  background-color: #0d111c;
+  width: 90%;
+  max-width: 500px;
+  padding: 20px 30px;
+  border-radius: 10px;
+  border: 1px solid #202a45;
+  z-index: 10000;
+}
+
+.modal-layout .couple {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-layout .close {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.modal-layout .login-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-layout .login-box label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.modal-layout .login-box input {
+  width: 100%;
+  height: 45px;
+  color: white;
+  padding: 15px 10px !important;
+  border: 1px solid #35445e !important;
+  border-radius: 10px !important;
+  font-size: 17px !important;
+  background-color: transparent !important;
+}
+
+.modal-layout .login-box .couple {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-layout .login-box .couple > div {
+  flex: 1;
+}
+
+.modal-layout .login-box button {
+  width: 100%;
+  height: 45px;
+  border-radius: 25px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.modal-layout .forgot-password {
+  text-align: end;
+  margin-top: 5px;
+}
+
+.modal-layout .forgot-password a {
+  color: rgb(255, 55, 55);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.modal-layout .login-box .link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.modal-layout .login-box .link a {
+  color: #ff4242;
+  text-decoration: none;
+}
+
+.modal-layout .text-danger {
+  color: red;
+  margin-top: 4px;
+  line-height: 12px;
+  font-size: 12px;
+}
+
+/* ====== RESPONSIVE HEADER ====== */
+@media (max-width: 768px) {
+  header {
+    padding: 0 16px;
+  }
+
+  header .logo {
+    margin-left: 0;
+  }
+
+  header .logo img {
+    width: 60px;
+    height: 40px;
+  }
+
+  header .logo-text {
+    display: block;
+  }
+
+  header .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #0B0D13;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    gap: 25px;
+    padding: 20px 0;
+    z-index: 8999;
+    margin: 0;
+  }
+
+  header .nav-links {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  header #menu-toggle:checked ~ .nav {
+    display: flex;
+  }
+
+  header .menu-icon {
+    display: flex;
+    margin-left: auto;
+  }
+
+  header .button {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-left: 0;
+  }
+
+  header .button-black,
+  header .button-red {
+    border-radius: 6px !important;
+    padding: 10px 20px;
+    font-weight: bold;
+  }
+
+  header .button-black {
+    background: transparent;
+    border: 1px solid #394d70;
+  }
+
+  footer .social-items .group {
+    width: 100%;
+    justify-content: center;
+  }
+}

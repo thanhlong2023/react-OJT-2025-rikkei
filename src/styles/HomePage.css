@@ -1,0 +1,544 @@
+/* ========================================
+   HOMEPAGE.CSS - HomePage specific styles only
+   Matches design: Desktop 4-col grid + sidebar
+   ======================================== */
+
+/* ====== BANNER SWIPER ====== */
+.div-imgHead {
+  width: 100%;
+  overflow: hidden;
+  margin-top: -80px;
+  position: relative;
+}
+
+/* Fixed aspect ratio container for consistent banner height */
+.div-imgHead .swiper {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+}
+
+.div-imgHead .swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.imgHead {
+  width: 100%;
+  height: 100%;
+}
+
+.imgHead img {
+  border-radius: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Banner navigation buttons */
+.div-imgHead .swiper-button-next,
+.div-imgHead .swiper-button-prev {
+  display: flex;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.div-imgHead:hover .swiper-button-next,
+.div-imgHead:hover .swiper-button-prev {
+  opacity: 1;
+}
+
+.div-imgHead .swiper-button-next::after,
+.div-imgHead .swiper-button-prev::after {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Banner pagination dots */
+.div-imgHead .swiper-pagination {
+  bottom: 16px !important;
+}
+
+.div-imgHead .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 1;
+}
+
+.div-imgHead .swiper-pagination-bullet-active {
+  background: white;
+}
+
+/* ====== MAIN LAYOUT ====== */
+.main1 { display: flex; justify-content: center; }
+.main2 { display: none; }
+
+/* ====== PC LAYOUT (≥1024px) ====== */
+@media (min-width: 1024px) {
+  .main1 {
+    width: 100%;
+    max-width: 1440px;
+    margin: 40px auto 60px;
+    padding: 0 80px;
+    box-sizing: border-box;
+  }
+
+  .box-main1 {
+    width: 100%;
+    max-width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  /* Left section - Movies */
+  .trai {
+    flex: 1;
+    max-width: 980px;
+  }
+
+  .main1-title1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+  }
+
+  .main1-title1:first-child {
+    margin-top: 0;
+  }
+
+  .divicon {
+    display: flex;
+    font-size: 20px;
+    font-weight: 600;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .main1-title1 a {
+    color: #9CA3AF;
+    font-size: 14px;
+  }
+
+  .main1-title1 a:hover {
+    color: white;
+  }
+
+  /* Movie Cards Grid - 4 columns */
+  .main1-Card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+  }
+
+  .card img {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover img {
+    transform: scale(1.02);
+  }
+
+  .card-p {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #9CA3AF;
+  }
+
+  .name-movi {
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  /* Right sidebar - Promotions & Events */
+  .phai {
+    width: 260px;
+    flex-shrink: 0;
+  }
+
+  .phai-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    margin-top: 30px;
+  }
+
+  .phai-title:first-child {
+    margin-top: 0;
+  }
+
+  .km {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .phai-title a {
+    color: #9CA3AF;
+    font-size: 13px;
+  }
+
+  .phai-title a:hover {
+    color: white;
+  }
+
+  .phai-img1 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  .phai-img1 a {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #374151;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .phai-img1 a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  }
+
+  .phai-img1 img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+  }
+
+  /* Advertisement banners - 3 images with larger center */
+  .Box5 {
+    /* width: 100%; */
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .Box5 .b5-div {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+
+  /* Center image is larger */
+  .Box5 .b5-div:nth-child(2) {
+    flex: 1.5;
+  }
+
+  .Box5 .b5-div:hover {
+    transform: translateY(-2px);
+  }
+
+  .Box5 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+}
+
+/* ====== TABLET LAYOUT (768px - 1023px) ====== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .main1 { display: none; }
+  .main2 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 24px 40px;
+    box-sizing: border-box;
+  }
+
+  .div-imgHead { 
+    margin-top: 0; 
+  }
+
+  /* Tablet banner - taller aspect ratio */
+  .div-imgHead .swiper {
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Hide navigation arrows on tablet */
+  .div-imgHead .swiper-button-next,
+  .div-imgHead .swiper-button-prev {
+    display: none;
+  }
+
+  /* Smaller pagination dots for tablet */
+  .div-imgHead .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+  }
+
+  .Box1, .Box2, .Box3, .Box4 {
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  .Box1 { margin-top: 20px; }
+
+  .b2-title1, .b3-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .Card2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Card2 img {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .Card2 .ft-name-movie {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .Card3 {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .Card3:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  }
+
+  .Card3 img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+  }
+
+  .Card3 .content {
+    padding: 14px;
+    background: #1A1D23;
+  }
+
+  .Card3 .op-7 {
+    font-size: 13px;
+    color: #9CA3AF;
+    margin-bottom: 6px;
+  }
+
+  .Card3 .fs-6 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #E5E7EB;
+  }
+
+  /* Advertisement banner - single full-width */
+  .Box5 {
+    width: 100%;
+    margin-top: 32px;
+    padding: 0 24px;
+  }
+
+  .Box5 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* ====== MOBILE LAYOUT (≤767px) ====== */
+@media (max-width: 767px) {
+  .main1 { display: none; }
+  .main2 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .div-imgHead { 
+    margin-top: 0; 
+  }
+
+  /* Mobile banner - even taller aspect ratio */
+  .div-imgHead .swiper {
+    aspect-ratio: 16 / 10;
+  }
+
+  /* Hide navigation arrows on mobile */
+  .div-imgHead .swiper-button-next,
+  .div-imgHead .swiper-button-prev {
+    display: none;
+  }
+
+  /* Smaller pagination dots for mobile */
+  .div-imgHead .swiper-pagination {
+    bottom: 12px !important;
+  }
+
+  .div-imgHead .swiper-pagination-bullet {
+    width: 6px;
+    height: 6px;
+  }
+
+  .Box1, .Box2, .Box3, .Box4 {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .Box1 { margin-top: 16px; }
+
+  .b2-title1, .b3-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  .Card2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Card2 img {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .Card2 .ft-name-movie {
+    margin-top: 8px;
+    font-size: 13px;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .Card3 {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  }
+
+  .Card3 img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+  }
+
+  .Card3 .content {
+    padding: 12px;
+    background: #1A1D23;
+  }
+
+  .Card3 .op-7 {
+    font-size: 12px;
+    color: #9CA3AF;
+    margin-bottom: 4px;
+  }
+
+  .Card3 .fs-6 {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #E5E7EB;
+  }
+
+  /* Advertisement banner - single full-width */
+  .Box5 {
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  .Box5 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* ====== EXTRA SMALL MOBILE (≤390px) ====== */
+@media (max-width: 390px) {
+  .main2 {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .b2-title1, .b3-title {
+    font-size: 15px;
+  }
+
+  .Card2 .ft-name-movie {
+    font-size: 12px;
+  }
+
+  .Card3 img {
+    height: 140px;
+  }
+
+  .Card3 .op-7 {
+    font-size: 11px;
+  }
+
+  .Card3 .fs-6 {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,14 @@
+/* ========================================
+   INDEX.CSS - Main entry point
+   Import order matters!
+   ======================================== */
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
+
+/* Global styles - utilities, reset, common components */
+@import './styles/global.css';
+
+/* Layout - header, footer, modals */
+@import './styles/layout.css';

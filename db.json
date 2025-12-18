@@ -1,0 +1,1297 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@cinema.com",
+      "password": "$2a$10$EvceWanTsFzxz5W3vfyi4u4xuH0NEBA7VBzLELs1iz1B8iYQ8Abj2",
+      "name": "Admin User",
+      "firstName": "Admin",
+      "lastName": "User",
+      "userName": "admin",
+      "role": "admin",
+      "phone": "0123456789",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "email": "long@gmail.com",
+      "password": "$2a$10$EvceWanTsFzxz5W3vfyi4u4xuH0NEBA7VBzLELs1iz1B8iYQ8Abj2",
+      "firstName": "long",
+      "lastName": "cao",
+      "userName": "longcao",
+      "phoneNumber": "0328770709",
+      "confirmPassword": "123456",
+      "name": "long cao",
+      "phone": "0328770709",
+      "role": "user",
+      "createdAt": "2025-12-18T09:40:50.689Z",
+      "id": 3
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "admin"
+    },
+    {
+      "id": 2,
+      "name": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Hành động",
+      "slug": "hanh-dong"
+    },
+    {
+      "id": 2,
+      "name": "Hài hước",
+      "slug": "hai-huoc"
+    },
+    {
+      "id": 3,
+      "name": "Tâm lý",
+      "slug": "tam-ly"
+    },
+    {
+      "id": 4,
+      "name": "Kinh dị",
+      "slug": "kinh-di"
+    },
+    {
+      "id": 5,
+      "name": "Phiêu lưu",
+      "slug": "phieu-luu"
+    },
+    {
+      "id": 6,
+      "name": "Hoạt hình",
+      "slug": "hoat-hinh"
+    }
+  ],
+  "movies": [
+    {
+      "id": 1,
+      "title": "2gether: The Series",
+      "video": "https://www.youtube.com/embed/ELUwZWFjgQw?si=NEBKL9IlxkshT7Vn",
+      "country": "Thailand",
+      "duration": 120,
+      "age_limit": "T18",
+      "image": "https://upload.wikimedia.org/wikipedia/vi/6/68/2gether_The_Series_2020_poster.jpg",
+      "tag": [
+        "Tình yêu",
+        "Lãng Mạn"
+      ],
+      "format": "3D",
+      "author": [
+        "Nguyễn Văn A",
+        "Trần Thị B"
+      ],
+      "actor": [
+        "Metawin Opas-iamkajorn",
+        "Vachirawit Chiva-aree"
+      ],
+      "description": "Tine được một chàng trai khác trong trường đại học tên là Green tỏ tình và theo đuổi. Để Green từ bỏ ý định theo đuổi mình, Tine đã theo lời khuyên của bạn bè, thuyết phục Sarawat - một tay guitar và cầu thủ bóng đá điển trai nổi tiếng của trường - giả làm bạn trai của cậu.",
+      "premiere": "2025-06-04",
+      "status": "showing"
+    },
+    {
+      "id": 2,
+      "title": "BLACKPINK WORLD TOUR [KHỞI NGUYÊN HỒNG] IN CINEMAS",
+      "video": "https://www.youtube.com/embed/-MB0aNdRyUY?si=l3kARDu0C2B65dWO",
+      "country": "Korea",
+      "duration": 100,
+      "age_limit": "T18",
+      "tag": [
+        "Ca nhạc"
+      ],
+      "format": "2D",
+      "image": "https://metiz.vn/media/poster_film/bp_700x1000_1_.jpg",
+      "author": [
+        "Js"
+      ],
+      "actor": [
+        "Jisoo",
+        "Jennie",
+        "Rosé",
+        "Lisa"
+      ],
+      "description": "Kỷ niệm 8 năm ra mắt, BLACKPINK công bố 'BORN PINK' - Chuyến lưu diễn lập kỷ lục toàn cầu với hơn 1,8 triệu khán giả sẽ được công chiếu tại rạp phim trên toàn thế giới!",
+      "premiere": "2025-05-29",
+      "status": "upcoming"
+    },
+    {
+      "id": 3,
+      "title": "ELIO - CẬU BÉ ĐẾN TỪ TRÁI ĐẤT",
+      "video": "https://www.youtube.com/embed/zrExnd8Tbc0?si=8rvsfOdW_a-ZfvTq",
+      "country": "Japan",
+      "duration": 130,
+      "age_limit": "T13",
+      "tag": [
+        "Hành động",
+        "Hoạt hình"
+      ],
+      "format": "2D",
+      "image": "https://touchcinema.com/uploads/slider-app/elio-vn-poster.jpg",
+      "author": [
+        "Adrian Molina",
+        "Madeline Sharafian",
+        "Domee Shi"
+      ],
+      "actor": [
+        "Yonas Kibreab",
+        "Zoe Saldaña",
+        "Brad Garrett"
+      ],
+      "description": "Elio là một cậu bé đam mê vũ trụ với trí tưởng tượng phong phú. Một hôm, cậu bất ngờ phải tham gia một cuộc phiêu lưu ngoài vũ trụ.",
+      "premiere": "2025-06-03",
+      "status": "showing"
+    },
+    {
+      "id": 4,
+      "title": "MƯA LỬA: ANH TRAI VƯỢT NGÀN CHÔNG GAI MOVIE",
+      "video": "https://www.youtube.com/embed/eqMCRTd8egU?si=XJ7bI0jA8MRWkoGa",
+      "country": "Vietnam",
+      "duration": 90,
+      "age_limit": "T18",
+      "tag": [
+        "Ca nhạc",
+        "Giải trí"
+      ],
+      "format": "3D",
+      "image": "https://cinema.momocdn.net/img/75837038244383413-chonggai.png?size=M",
+      "author": [
+        "Đinh Hà Uyên Thư"
+      ],
+      "actor": [
+        "Gia Tộc Anh Tài"
+      ],
+      "description": "Dự án phim đặc biệt xuất phát từ hành trình ấn tượng của 33 Anh Tài trong chương trình truyền hình thực tế Anh Trai Vượt Ngàn Chông Gai 2024.",
+      "premiere": "2025-05-31",
+      "status": "showing"
+    },
+    {
+      "id": 5,
+      "title": "Mười",
+      "video": "https://www.youtube.com/embed/n-DTV6t7Cmo?si=AcKiNgACyzDiZMfN",
+      "country": "Vietnam",
+      "duration": 135,
+      "age_limit": "T18",
+      "tag": [
+        "Kinh dị",
+        "Hành Động"
+      ],
+      "format": "3D",
+      "image": "https://upload.wikimedia.org/wikipedia/vi/c/c8/Muoi.jpg",
+      "author": [
+        "Tấn Hoàng Thông"
+      ],
+      "actor": [
+        "Anh Thư",
+        "Bình Minh",
+        "Hồng Ánh"
+      ],
+      "description": "Câu chuyện 'Mười' xoay quanh một lời nguyền bí ẩn từ thời Pháp thuộc.",
+      "premiere": "2025-06-06",
+      "status": "upcoming"
+    },
+    {
+      "id": 6,
+      "title": "Trần Tình Lệnh",
+      "video": "https://www.youtube.com/embed/vV_ixJISQGQ?si=LvwTd54wqB_kQJ6z",
+      "country": "Trung Quốc",
+      "duration": 140,
+      "age_limit": "T18",
+      "tag": [
+        "Tình yêu",
+        "Lãng Mạn"
+      ],
+      "format": "3D",
+      "image": "https://upload.wikimedia.org/wikipedia/vi/3/31/Theuntamed.jpg",
+      "author": [
+        "Trịnh Vĩ Văn",
+        "Trần Gia Lâm"
+      ],
+      "actor": [
+        "Tiêu Chiến Vương Nhất Bác"
+      ],
+      "description": "16 năm trước, giới tu chân - đứng đầu bởi Kỳ Sơn Ôn thị hùng mạnh - cùng tứ đại gia tộc tu tiên lớn.",
+      "premiere": "2025-06-02",
+      "status": "showing"
+    },
+    {
+      "title": "Người Nhện: Không Còn Nhà",
+      "duration": 148,
+      "country": "United States of America",
+      "age_limit": "P",
+      "premiere": "2021-12-15",
+      "status": "showing",
+      "image": "https://image.tmdb.org/t/p/w500/y4SQ2dJ1y2LBUnxTH7hCe8sr29c.jpg",
+      "video": "https://www.youtube.com/embed/o4NzWTNqSto",
+      "tag": [
+        "Phim Hành Động",
+        "Phim Phiêu Lưu",
+        "Phim Khoa Học Viễn Tưởng"
+      ],
+      "author": [
+        "Jon Watts"
+      ],
+      "actor": [
+        "Tom Holland",
+        "Zendaya",
+        "Benedict Cumberbatch",
+        "Jacob Batalon",
+        "Jon Favreau"
+      ],
+      "description": "Peter Parker đã bị lộ mặt và không còn có thể tách biệt cuộc sống bình thường của mình với những yêu cầu cao của việc trở thành một Siêu anh hùng. Khi anh ta yêu cầu sự giúp đỡ từ Doctor Strange, mọi thứ càng trở nên nguy hiểm hơn, buộc anh ta phải khám phá ra ý nghĩa thực sự của việc trở thành Người Nhện.",
+      "userId": 1,
+      "schedule": [],
+      "id": 7
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "🌈✨ SUẤT CHIẾU ĐẶC BIỆT SÁNG THỨ 7 – CUTE QUÁ TRỜI QUÁ ĐẤT!!! ✨🌈",
+      "date": "2025-11-11",
+      "description": "🎥 Chỉ có tại Trung tâm Chiếu phim Quốc gia – NCC nha cả nhà ơiii~ 🏃‍♀️🏃‍♂️\n\n💌 Team 'yêu phim – thích quà' đâu rồiii? Mỗi sáng Thứ Bảy, tụi mình lại có một món quà nhỏ xinh yêu ơi là yêu.",
+      "img": [
+        "/assets/img/0018400.png",
+        "/assets/img/bruh.png"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Các bé xem phim tập thể tại Trung tâm Chiếu phim Quốc gia!!!",
+      "date": "2025-02-14",
+      "description": "🌈 Nào nào ~~ mình cùng nắm tay nhau tới Trung tâm Chiếu phim Quốc gia thôi nào!\n📽️ Một mùa hè đầy sắc màu đang chờ đón các bé với những bộ phim hoạt hình siêu xịn, siêu cưng!",
+      "img": [
+        "/assets/img/0511.png",
+        "/assets/img/0512.png",
+        "/assets/img/0513.png"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "CHƯƠNG TRÌNH PHIM HÈ 2025 🎉",
+      "date": "2025-09-11",
+      "description": "🎉 HÈ NÀY CÙNG ĐẾN TRUNG TÂM CHIẾU PHIM QUỐC GIA XEM PHIM NHÉ!\n📍 Trung tâm Chiếu phim Quốc gia thân tặng ba mẹ và các bạn nhỏ một chương trình phim hè rực rỡ sắc màu!",
+      "img": [
+        "/assets/img/0514.png"
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "id": 1,
+      "title": "Chương trình tặng quà nhân dịp mùng 8 tháng 3 !!!",
+      "date": "2025-06-04",
+      "description": "Đi xem phim Mùng 8-3 nhận ngay gấu xinh (bật mí mấy bé gấu nè hàng limited của chúng tớ nha)\nHơn 100 phần quà đã được chúng tớ chuẩn bị để gửi đến khán giả thân iu nè !!!",
+      "img": [
+        "http://apiv2.chieuphimquocgia.com.vn/Content/Images/Master/0018400.jpg"
+      ]
+    }
+  ],
+  "theaters": [
+    {
+      "id": 1,
+      "name": "Trung tâm Chiếu phim Quốc gia",
+      "location": "87 Láng Hạ, Ba Đình, Hà Nội",
+      "phone": "024.35141791",
+      "created_at": "2025-01-01T00:00:00.000Z"
+    }
+  ],
+  "screens": [
+    {
+      "id": 1,
+      "theaterId": 1,
+      "name": "Phòng 1",
+      "capacity": 100,
+      "type": "IMAX",
+      "rows": 10,
+      "cols": 10,
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "theaterId": 1,
+      "name": "Phòng 2",
+      "capacity": 50,
+      "type": "3D",
+      "rows": 5,
+      "cols": 10,
+      "userId": 1
+    }
+  ],
+  "showtimes": [
+    {
+      "id": 1,
+      "movieId": 1,
+      "screenId": 1,
+      "startTime": "2025-06-13T17:50:00",
+      "endTime": "2025-06-13T19:50:00",
+      "price": 50000
+    },
+    {
+      "id": 2,
+      "movieId": 1,
+      "screenId": 2,
+      "startTime": "2025-06-13T14:22:00",
+      "endTime": "2025-06-13T16:22:00",
+      "price": 60000
+    },
+    {
+      "id": 3,
+      "movieId": 2,
+      "screenId": 2,
+      "startTime": "2025-06-14T17:26:00",
+      "endTime": "2025-06-14T19:06:00",
+      "price": 60000
+    },
+    {
+      "movieId": 7,
+      "screenId": 1,
+      "startTime": "2025-12-18T18:03",
+      "endTime": "2025-12-18T20:31",
+      "price": 50000,
+      "userId": 1,
+      "id": 4
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "userId": 2,
+      "showtimeId": 1,
+      "totalSeat": 2,
+      "totalPrice": 100000,
+      "createdAt": "2025-06-10T09:00:00.000Z",
+      "status": "completed",
+      "paymentId": 1
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "bookingId": 1,
+      "method": "VNPAY",
+      "status": "completed",
+      "amount": 100000,
+      "transactionId": "VNP123456",
+      "time": "2025-06-10T09:05:00.000Z"
+    }
+  ],
+  "seats": [
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 1,
+      "code": "A1",
+      "type": "standard",
+      "status": "active",
+      "id": 1
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 9,
+      "code": "B9",
+      "type": "standard",
+      "status": "active",
+      "id": 2
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 2,
+      "code": "A2",
+      "type": "standard",
+      "status": "active",
+      "id": 3
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 10,
+      "code": "B10",
+      "type": "standard",
+      "status": "active",
+      "id": 4
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 1,
+      "code": "C1",
+      "type": "standard",
+      "status": "active",
+      "id": 5
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 2,
+      "code": "C2",
+      "type": "standard",
+      "status": "active",
+      "id": 6
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 3,
+      "code": "C3",
+      "type": "standard",
+      "status": "active",
+      "id": 7
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 4,
+      "code": "C4",
+      "type": "standard",
+      "status": "active",
+      "id": 8
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 5,
+      "code": "C5",
+      "type": "standard",
+      "status": "active",
+      "id": 9
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 6,
+      "code": "C6",
+      "type": "standard",
+      "status": "active",
+      "id": 10
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 7,
+      "code": "C7",
+      "type": "standard",
+      "status": "active",
+      "id": 11
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 8,
+      "code": "C8",
+      "type": "standard",
+      "status": "active",
+      "id": 12
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 9,
+      "code": "C9",
+      "type": "standard",
+      "status": "active",
+      "id": 13
+    },
+    {
+      "screenId": 1,
+      "row": "C",
+      "col": 10,
+      "code": "C10",
+      "type": "standard",
+      "status": "active",
+      "id": 14
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 3,
+      "code": "A3",
+      "type": "standard",
+      "status": "active",
+      "id": 15
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 1,
+      "code": "D1",
+      "type": "standard",
+      "status": "active",
+      "id": 16
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 2,
+      "code": "D2",
+      "type": "standard",
+      "status": "active",
+      "id": 17
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 3,
+      "code": "D3",
+      "type": "standard",
+      "status": "active",
+      "id": 18
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 4,
+      "code": "D4",
+      "type": "standard",
+      "status": "active",
+      "id": 19
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 5,
+      "code": "D5",
+      "type": "standard",
+      "status": "active",
+      "id": 20
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 6,
+      "code": "D6",
+      "type": "standard",
+      "status": "active",
+      "id": 21
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 4,
+      "code": "A4",
+      "type": "standard",
+      "status": "active",
+      "id": 22
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 5,
+      "code": "A5",
+      "type": "standard",
+      "status": "active",
+      "id": 23
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 6,
+      "code": "A6",
+      "type": "standard",
+      "status": "active",
+      "id": 24
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 7,
+      "code": "A7",
+      "type": "standard",
+      "status": "active",
+      "id": 25
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 8,
+      "code": "A8",
+      "type": "standard",
+      "status": "active",
+      "id": 26
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 7,
+      "code": "D7",
+      "type": "standard",
+      "status": "active",
+      "id": 27
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 9,
+      "code": "A9",
+      "type": "standard",
+      "status": "active",
+      "id": 28
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 8,
+      "code": "D8",
+      "type": "standard",
+      "status": "active",
+      "id": 29
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 9,
+      "code": "D9",
+      "type": "standard",
+      "status": "active",
+      "id": 30
+    },
+    {
+      "screenId": 1,
+      "row": "D",
+      "col": 10,
+      "code": "D10",
+      "type": "standard",
+      "status": "active",
+      "id": 31
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 1,
+      "code": "E1",
+      "type": "standard",
+      "status": "active",
+      "id": 32
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 2,
+      "code": "E2",
+      "type": "standard",
+      "status": "active",
+      "id": 33
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 3,
+      "code": "E3",
+      "type": "standard",
+      "status": "active",
+      "id": 34
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 4,
+      "code": "E4",
+      "type": "standard",
+      "status": "active",
+      "id": 35
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 5,
+      "code": "E5",
+      "type": "standard",
+      "status": "active",
+      "id": 36
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 6,
+      "code": "E6",
+      "type": "standard",
+      "status": "active",
+      "id": 37
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 7,
+      "code": "E7",
+      "type": "standard",
+      "status": "active",
+      "id": 38
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 8,
+      "code": "E8",
+      "type": "standard",
+      "status": "active",
+      "id": 39
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 9,
+      "code": "E9",
+      "type": "standard",
+      "status": "active",
+      "id": 40
+    },
+    {
+      "screenId": 1,
+      "row": "E",
+      "col": 10,
+      "code": "E10",
+      "type": "standard",
+      "status": "active",
+      "id": 41
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 1,
+      "code": "F1",
+      "type": "standard",
+      "status": "active",
+      "id": 42
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 2,
+      "code": "F2",
+      "type": "standard",
+      "status": "active",
+      "id": 43
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 3,
+      "code": "F3",
+      "type": "standard",
+      "status": "active",
+      "id": 44
+    },
+    {
+      "screenId": 1,
+      "row": "A",
+      "col": 10,
+      "code": "A10",
+      "type": "standard",
+      "status": "active",
+      "id": 45
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 1,
+      "code": "B1",
+      "type": "standard",
+      "status": "active",
+      "id": 46
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 2,
+      "code": "B2",
+      "type": "standard",
+      "status": "active",
+      "id": 47
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 3,
+      "code": "B3",
+      "type": "standard",
+      "status": "active",
+      "id": 48
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 4,
+      "code": "B4",
+      "type": "standard",
+      "status": "active",
+      "id": 49
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 4,
+      "code": "F4",
+      "type": "standard",
+      "status": "active",
+      "id": 50
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 5,
+      "code": "B5",
+      "type": "standard",
+      "status": "active",
+      "id": 51
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 5,
+      "code": "F5",
+      "type": "standard",
+      "status": "active",
+      "id": 52
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 6,
+      "code": "F6",
+      "type": "standard",
+      "status": "active",
+      "id": 53
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 7,
+      "code": "F7",
+      "type": "standard",
+      "status": "active",
+      "id": 54
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 8,
+      "code": "F8",
+      "type": "standard",
+      "status": "active",
+      "id": 55
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 9,
+      "code": "F9",
+      "type": "standard",
+      "status": "active",
+      "id": 56
+    },
+    {
+      "screenId": 1,
+      "row": "F",
+      "col": 10,
+      "code": "F10",
+      "type": "standard",
+      "status": "active",
+      "id": 57
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 1,
+      "code": "G1",
+      "type": "standard",
+      "status": "active",
+      "id": 58
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 2,
+      "code": "G2",
+      "type": "standard",
+      "status": "active",
+      "id": 59
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 3,
+      "code": "G3",
+      "type": "standard",
+      "status": "active",
+      "id": 60
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 4,
+      "code": "G4",
+      "type": "standard",
+      "status": "active",
+      "id": 61
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 5,
+      "code": "G5",
+      "type": "standard",
+      "status": "active",
+      "id": 62
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 6,
+      "code": "G6",
+      "type": "standard",
+      "status": "active",
+      "id": 63
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 7,
+      "code": "G7",
+      "type": "standard",
+      "status": "active",
+      "id": 64
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 8,
+      "code": "G8",
+      "type": "standard",
+      "status": "active",
+      "id": 65
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 9,
+      "code": "G9",
+      "type": "standard",
+      "status": "active",
+      "id": 66
+    },
+    {
+      "screenId": 1,
+      "row": "G",
+      "col": 10,
+      "code": "G10",
+      "type": "standard",
+      "status": "active",
+      "id": 67
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 1,
+      "code": "H1",
+      "type": "standard",
+      "status": "active",
+      "id": 68
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 6,
+      "code": "B6",
+      "type": "standard",
+      "status": "active",
+      "id": 69
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 2,
+      "code": "H2",
+      "type": "standard",
+      "status": "active",
+      "id": 70
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 3,
+      "code": "H3",
+      "type": "standard",
+      "status": "active",
+      "id": 71
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 7,
+      "code": "B7",
+      "type": "standard",
+      "status": "active",
+      "id": 72
+    },
+    {
+      "screenId": 1,
+      "row": "B",
+      "col": 8,
+      "code": "B8",
+      "type": "standard",
+      "status": "active",
+      "id": 73
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 4,
+      "code": "H4",
+      "type": "standard",
+      "status": "active",
+      "id": 74
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 5,
+      "code": "H5",
+      "type": "standard",
+      "status": "active",
+      "id": 75
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 6,
+      "code": "H6",
+      "type": "standard",
+      "status": "active",
+      "id": 76
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 7,
+      "code": "H7",
+      "type": "standard",
+      "status": "active",
+      "id": 77
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 8,
+      "code": "H8",
+      "type": "standard",
+      "status": "active",
+      "id": 78
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 9,
+      "code": "H9",
+      "type": "standard",
+      "status": "active",
+      "id": 79
+    },
+    {
+      "screenId": 1,
+      "row": "H",
+      "col": 10,
+      "code": "H10",
+      "type": "standard",
+      "status": "active",
+      "id": 80
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 1,
+      "code": "I1",
+      "type": "standard",
+      "status": "active",
+      "id": 81
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 2,
+      "code": "I2",
+      "type": "standard",
+      "status": "active",
+      "id": 82
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 3,
+      "code": "I3",
+      "type": "standard",
+      "status": "active",
+      "id": 83
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 4,
+      "code": "I4",
+      "type": "standard",
+      "status": "active",
+      "id": 84
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 5,
+      "code": "I5",
+      "type": "standard",
+      "status": "active",
+      "id": 85
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 6,
+      "code": "I6",
+      "type": "standard",
+      "status": "active",
+      "id": 86
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 7,
+      "code": "I7",
+      "type": "standard",
+      "status": "active",
+      "id": 87
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 8,
+      "code": "I8",
+      "type": "standard",
+      "status": "active",
+      "id": 88
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 9,
+      "code": "I9",
+      "type": "standard",
+      "status": "active",
+      "id": 89
+    },
+    {
+      "screenId": 1,
+      "row": "I",
+      "col": 10,
+      "code": "I10",
+      "type": "standard",
+      "status": "active",
+      "id": 90
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 1,
+      "code": "J1",
+      "type": "vip",
+      "status": "active",
+      "id": 91
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 2,
+      "code": "J2",
+      "type": "standard",
+      "status": "active",
+      "id": 92
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 3,
+      "code": "J3",
+      "type": "standard",
+      "status": "active",
+      "id": 93
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 4,
+      "code": "J4",
+      "type": "standard",
+      "status": "active",
+      "id": 94
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 5,
+      "code": "J5",
+      "type": "standard",
+      "status": "active",
+      "id": 95
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 6,
+      "code": "J6",
+      "type": "standard",
+      "status": "active",
+      "id": 96
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 7,
+      "code": "J7",
+      "type": "standard",
+      "status": "active",
+      "id": 97
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 8,
+      "code": "J8",
+      "type": "standard",
+      "status": "active",
+      "id": 98
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 9,
+      "code": "J9",
+      "type": "standard",
+      "status": "active",
+      "id": 99
+    },
+    {
+      "screenId": 1,
+      "row": "J",
+      "col": 10,
+      "code": "J10",
+      "type": "standard",
+      "status": "active",
+      "id": 100
+    }
+  ],
+  "settings": {
+    "siteName": "Rạp Chiếu Phim",
+    "siteDescription": "Hệ thống rạp chiếu phim hàng đầu Việt Nam",
+    "contactEmail": "contact@cinema.com",
+    "contactPhone": "1900-xxxx",
+    "socialMedia": {
+      "facebook": "https://facebook.com/cinema",
+      "youtube": "https://youtube.com/cinema",
+      "instagram": "https://instagram.com/cinema"
+    }
+  }
+}
